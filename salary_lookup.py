@@ -25,6 +25,8 @@ import argparse
 import unicodedata
 from pathlib import Path
 
+import utils.transport
+import utils.session
 DATA_FILE = Path(__file__).parent / "salary_data.json"
 
 # Common Danish <-> anglicized spelling variants
